@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اختبار الاختيارات اللطيف والهادي</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- خلفية متحركة -->
+    <div class="background-animation" id="backgroundAnimation">
+        <!-- سيتم إنشاء الفقاعات والنجوم عبر JavaScript -->
+    </div>
+    
+    <!-- الموجات المتحركة -->
+    <div class="wave"></div>
+    <div class="wave"></div>
+    <div class="wave"></div>
+    
+    <div class="container">
+        <h1>اختبار الاختيارات اللطيف والهادي</h1>
+        
+        <!-- مرحلة الإدخال -->
+        <div id="nameStage" class="stage active">
+            <div class="input-group">
+                <label for="nameInput">ما اسمك الجميل؟</label>
+                <input type="text" id="nameInput" placeholder="اكتب اسمك هنا..." maxlength="30">
+            </div>
+            <button id="startBtn" class="btn">ابدأ الاختبار</button>
+        </div>
+        
+        <!-- مرحلة الترحيب -->
+        <div id="welcomeStage" class="stage">
+            <div id="welcomeMessage" class="welcome-message"></div>
+            <button id="continueBtn" class="btn">تابع إلى الأسئلة</button>
+        </div>
+        
+        <!-- مرحلة الأسئلة -->
+        <div id="questionsStage" class="stage">
+            <h2 id="questionTitle"></h2>
+            
+            <!-- شريط التقدم -->
+            <div class="progress-container">
+                <div class="progress-text">السؤال <span id="currentQuestion">1</span> من <span id="totalQuestions">3</span></div>
+                <div class="progress-bar">
+                    <div id="progressFill" class="progress-fill"></div>
+                </div>
+            </div>
+            
+            <!-- خيارات الأسئلة -->
+            <div id="optionsContainer" class="options-container"></div>
+            
+            <button id="nextBtn" class="btn">التالي</button>
+        </div>
+        
+        <!-- مرحلة النتائج -->
+        <div id="resultsStage" class="stage">
+            <h2>نتائج اختياراتك اللطيفة</h2>
+            
+            <div id="resultsContainer" class="results-container">
+                <!-- سيتم ملء النتائج هنا عبر JavaScript -->
+            </div>
+            
+            <button id="restartBtn" class="btn btn-secondary">أعد الاختبار مرة أخرى</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
